@@ -27,3 +27,11 @@ Sure thing!  You can use the contact option within the app or create an issue [h
 # Where is ORGHub data stored?
 
 ORGHub maintains all data within a secure database that is encrypted. Data is encrypted under the Advanced Encryption Standard (AES), and each encryption key is itself encrypted with a regularly rotated set of master keys.
+
+# Privacy Information 
+
+ ORGHub and its developer take your privacy very seriously. ORGHub does not sell or rent your data, and anonymous information is only collected to help make the app better.
+
+For analytics, ORGHub uses TelemetryDeck, a privacy-first, lightweight analytics solution that prides itself on being anonymous. The info collected here helps me make development decisions for ORGHub, for instance by knowing which percent of people use dark mode versuse light mode, if a feature is being used a lot, that kinda thing.
+
+ORGHub also uses the FireBase API Services in order to obtain your data as well as login functionality.   Google Firebase is covered by [Google's Privacy Policy](https://firebase.google.com/support/privacy).
