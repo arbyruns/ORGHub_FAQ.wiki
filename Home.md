@@ -1,4 +1,4 @@
-Welcome to the ORGHub_FAQ wiki!
+Welcome to the ORGHub FAQ wiki!
 
 # How does ORGHub data updated?
 
