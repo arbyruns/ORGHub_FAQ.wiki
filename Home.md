@@ -12,7 +12,7 @@ Not at this time.
 
 Not at this time.
 
-# What I don't have a google account or want to use Apple Sign In?
+# What if don't have a google account or don't want to use Apple Sign In?
 
 No worries! Please contact your agent for a username.
 
@@ -30,7 +30,7 @@ ORGHub maintains all data within a secure database that is encrypted. Data is en
 
 # Privacy Information 
 
- ORGHub and its developer take your privacy very seriously. ORGHub does not sell or rent your data, and anonymous information is only collected to help make the app better.
+ORGHub and its developer take your privacy very seriously. ORGHub does not sell or rent your data, and anonymous information is only collected to help make the app better.
 
 For analytics, ORGHub uses TelemetryDeck, a privacy-first, lightweight analytics solution that prides itself on being anonymous. The info collected here helps me make development decisions for ORGHub, for instance by knowing which percent of people use dark mode versuse light mode, if a feature is being used a lot, that kinda thing.
 
